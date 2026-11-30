@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <style>
+        #tooltip {
+            font-size: smaller;
+        }
+
+        #tooltip:hover {
+            font-size: 0;
+        }
+
+        #tooltip:hover::before {
+            color: forestgreen;
+            content: " (No one else ran...) ";
+            font-size: 16px;
+        }
+
+        li {
+            margin-bottom: 10px;
+        }
+    </style>
+    <title>All About Akaash</title>
+    <link rel="stylesheet" href="../styles/global.css">
+</head>
+
+<body>
+    <h1>Education</h1>
+    <span id="editDate">Last Update: 11/21/2026</span>
+    <br>
+    <br>
+    <span id="timeline">
+        <span id="highschool">
+            <details open>
+                <summary class="sectionHeader">High School</summary>
+                <p>I attended Conrad Schools of Science in Wilmington, Delaware for 6 - 12th grade. I chose the Computer
+                    Science pathway, and took AP courses in Math, Physics, CS, Anthropology, History, and English.</p>
+                <ul>
+                    <li>I was a member of the golf team and captained for 2 years. I played 1st position for a majority
+                        of 11th and 12th grade.</li>
+                    <li>I participated in student government, being the elected<span id="tooltip">&ast;</span> class
+                        treasurer for the class of 2021. </li>
+                    <li>I participated in Science Olympiad in multiple years, winning multiple top 3 awards in events
+                        such as mousetrap vehicle, wright stuff, and gravity vehicle.</li>
+                    <li>I graduated with a very good GPA, I don't remember it but it was well above 4.00. </li>
+                    <li>APs: Human Geography, Calculus AB, Calculus BC, Physics 1, Physics 2, World History, English
+                        Literature, English Language, Seminar, </li>
+                </ul>
+            </details>
+
+
+        </span>
+        <span id="College">
+            <details open>
+                <summary class="sectionHeader">College</summary>
+                <p>I attended Cornell University in Ithaca, New York, class of 2025. I was a computer science major,
+                    with a minor in mathematics. My computer science coursework focused on machine learning,
+                    particularly in vision tasks.</p>
+                <ul>
+                    <li>I was a member of Cornell Chem-e-Car. </li>
+                </ul>
+            </details>
+
+
+        </span>
+    </span>
+</body>
+
+</html>

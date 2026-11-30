@@ -7,25 +7,38 @@
             width: 400px;
         }
         #header {}
+
+        #tooltip:hover {
+            font-size: 0;
+        }
+        #tooltip:hover::before {
+            color: forestgreen;
+            content: "(for example, I had to learn how to actually type an emdash!)";
+            font-size: 16px;
+        }
         li {
             margin-top: 1%;
         }
+
+
     </style>
     <title>Akaash Mahinth's Personal Portfolio</title>
+    <link rel="stylesheet" href="styles/global.css">
+
 </head>
 
 <body>
     <div id="header">
-        <!-- <img id="pfp" src="image.png"> -->
+         <!-- <img id="pfp" src="image.png"> -->
         <p>
-            Hi! Welcome to my personal portfolio! The goal of this page is to present my work, acomplishments, and
+            <h2>Hi! Welcome to my personal portfolio!</h2>The goal of this page is to present my work, acomplishments, and
             career for
             quick and effective viewing. You might notice that its a bit simple... <br><br> Writing software is ever
             less a
             human task, and call it nostalgia or stubborness, I would like to write some code every now and then. For
             that
-            reason, this website will be handtyped <span>&mdash;</span> as entirely as I can at
-            least&ast;.
+            reason, this website will be handtyped <span id="tooltip">&mdash;</span> <a href="devblog/index.html">as entirely as I can at
+            least.</a>
         </p>
     </div>
     <div>
