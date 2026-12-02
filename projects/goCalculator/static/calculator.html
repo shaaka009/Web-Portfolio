@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Calculator in Go</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="calc.js" defer></script>
+
+</head>
+
+<body>
+    <h2>Golang Calculator</h2>
+    <p>Welcome to the golang calculator! This was taken on to help me familiarize myself with the basics of the Golang
+        language. Front end is basic HTML/CSS, go is used to open a HTTP server and handle calculation logic. </p>
+    <input id="screen" type="text" value="0">
+    <br>
+    <div class="pad">
+        <div class="nums" id="nums">
+            <button data-digit="1">1</button>
+            <button data-digit="2">2</button>
+            <button data-digit="3">3</button>
+            <button data-digit="4">4</button>
+            <button data-digit="5">5</button>
+            <button data-digit="6">6</button>
+            <button data-digit="7">7</button>
+            <button data-digit="8">8</button>
+            <button data-digit="9">9</button>
+            <button data-digit=".">.</button>
+            <button data-digit="0">0</button>
+            <button data-digit="^">^</button>
+        </div>
+
+        <div class="operators" id="operators">
+            <button id="+" data-digit="+">+</button>
+            <button id="del" data-digit="&#9249;">&#9249;</button>
+            <button id="-" data-digit="-">-</button>
+            <button id="enter" data-digit="&crarr;">&crarr;</button>
+            <button id="times" data-digit="&times;">&times;</button>
+            <button id="div" data-digit="&div;">&div;</button>
+        </div>
+    </div>
+
+</body>
+
+</html>
